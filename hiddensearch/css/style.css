@@ -1,0 +1,64 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background:linear-gradient(blue,black);
+
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0;
+    overflow: hidden;
+}
+
+.search{
+    height: 50px;
+
+    position: relative;
+}
+
+.search .input{
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    font-size: 18px;
+    padding:15px;
+    border: none;
+
+    animation: all 0.3s;
+}
+
+.input::placeholder{
+    color:silver;
+}
+
+.btn{
+    width: 50px;
+    height: 50px;
+    background-color:#fff;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+
+    position: absolute;
+    top:0;
+    left: 0;
+
+    animation: all 0.3s;
+}
+
+.input:focus,.btn:focus{
+    outline: 0;
+}
+
+.search.active .input{
+    width:200px;
+}
+
+.search.active .btn{
+    transform: translate(198px);
+}
+
